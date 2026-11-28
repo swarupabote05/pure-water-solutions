@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import Link from 'next/link'
 import { Mail, MapPin, Phone } from 'lucide-react'
 
 import { WhatsAppIcon } from '@/components/whatsapp-icon'
@@ -61,9 +62,9 @@ export function SiteFooter() {
                 </li>
               ))}
               <li>
-                <a href={site.privacyUrl} className={linkClass}>
+                <Link href={site.privacyUrl} className={linkClass}>
                   Privacy Policy
-                </a>
+                </Link>
               </li>
             </ul>
           </nav>
@@ -115,12 +116,12 @@ export function SiteFooter() {
           <p>
             &copy; {year} {site.name}. All rights reserved.
           </p>
-          <a
+          <Link
             href={site.privacyUrl}
             className="font-medium text-secondary-foreground underline-offset-4 transition-colors hover:text-primary hover:underline"
           >
             Privacy Policy
-          </a>
+          </Link>
         </div>
       </div>
     </footer>

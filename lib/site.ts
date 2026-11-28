@@ -12,7 +12,7 @@ export const site = {
   phoneTel: '+919359271864',
   whatsappNumber: '919359271864',
   email: 'purewatersol88@gmail.com',
-  privacyUrl: 'https://purewatersol.in/privacy-policy.html',
+  privacyUrl: '/privacy-policy',
   address: {
     street: 'Flat No. 101, Siddhivinayak Apartment, Venu Nagar Cotes, Wakad',
     locality: 'Pimpri-Chinchwad',
@@ -31,7 +31,7 @@ export function whatsappLink(message: string) {
 }
 
 export const whatsappMessages = {
-  book: 'Hello, I would like to book an RO service. Please share the details.',
+  book: 'Hello, I would like to book an RO service.',
   general: 'Hello, I would like to know more about your RO and water purifier services.',
   service: (title: string) =>
     `Hello, I would like to enquire about your "${title}" service. Please share the details.`,
@@ -228,6 +228,16 @@ export const brandCategories: BrandCategory[] = [
             brand: 'Native',
             images: [{ key: 'product:native', alt: 'Native wall-mounted water purifier dispensing water into a glass' }],
           },
+          {
+            name: 'Native M0',
+            brand: 'Native',
+            images: [{ key: 'product:native-m0', alt: 'Native M0 water purifier' }],
+          },
+          {
+            name: 'Native M1',
+            brand: 'Native',
+            images: [{ key: 'product:native-m1', alt: 'Native M1 water purifier' }],
+          },
         ],
       },
     ],
@@ -259,6 +269,70 @@ export const brandCategories: BrandCategory[] = [
       },
     ],
   },
+  {
+    id: 'livepure',
+    label: 'Livepure',
+    heading: 'Livepure',
+    groups: [
+      {
+        products: [
+          {
+            name: 'Livepure Water Purifier',
+            brand: 'Livepure',
+            images: [{ key: 'product:livpure', alt: 'Livepure water purifier' }],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'blue-star',
+    label: 'Blue Star',
+    heading: 'Blue Star',
+    groups: [
+      {
+        products: [
+          {
+            name: 'Blue Star Water Purifier',
+            brand: 'Blue Star',
+            images: [{ key: 'product:blue-star', alt: 'Blue Star water purifier' }],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'faber',
+    label: 'Faber',
+    heading: 'Faber',
+    groups: [
+      {
+        products: [
+          {
+            name: 'Faber Water Purifier',
+            brand: 'Faber',
+            images: [{ key: 'product:faber', alt: 'Faber water purifier' }],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'kent',
+    label: 'Kent',
+    heading: 'Kent',
+    groups: [
+      {
+        products: [
+          {
+            name: 'Kent Water Purifier',
+            brand: 'Kent',
+            images: [{ key: 'product:kent', alt: 'Kent water purifier' }],
+          },
+        ],
+      },
+    ],
+  },
 ]
 
-export const servicedBrands = ['Pureit', 'AO Smith', 'Aqua ERA', 'LX One', 'Lexzon', 'Native', 'Kent', 'Aquaguard']
+export const servicedBrands = ['Pureit', 'AO Smith', 'Aqua ERA', 'LX One', 'Lexzon', 'Kent', 'Aquaguard', 'Livepure', 'Blue Star', 'Faber']

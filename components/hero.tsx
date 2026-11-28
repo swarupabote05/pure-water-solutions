@@ -5,7 +5,7 @@ import { WhatsAppIcon } from '@/components/whatsapp-icon'
 import { site, whatsappLink, whatsappMessages } from '@/lib/site'
 import { cn } from '@/lib/utils'
 
-const highlights = ['RO Repair & Maintenance', 'Filter Replacement', 'New RO Installation', 'All Major RO Brands']
+const highlights = ['RO Repair & Maintenance', 'Water Filter Checkup', 'New RO Installation', 'All Brand Water Purifier Checkup']
 
 const bubbles = [
   { left: 4, size: 18, dur: 13, delay: 0, drift: 30 },
@@ -96,34 +96,35 @@ export function Hero() {
           style={{ '--delay': '0.05s' } as CSSProperties}
         >
           <MapPin className="size-4 text-primary" aria-hidden="true" />
-          RO Repair &amp; Water Purifier Service in Wakad, Pune
+          RO Repair &amp; Water Purifier Service in , Pune
         </p>
 
         <h1
           id="hero-title"
-          className="mt-7 text-balance text-5xl font-semibold leading-[1.05] tracking-tight text-foreground sm:text-7xl lg:text-8xl"
+          className="mt-7 max-w-4xl text-balance text-3xl font-semibold leading-[1.15] tracking-tight text-foreground sm:text-5xl lg:text-6xl"
         >
-          <Word delay={0.12}>Pure</Word> <Word delay={0.2}>Water.</Word>
-          <br />
-          <Word delay={0.3} className="bg-linear-to-r from-brand-deep via-primary to-brand-sky bg-clip-text text-transparent">
-            Perfect
+          <Word delay={0.12}>Fast,</Word> <Word delay={0.16}>Reliable</Word> <Word delay={0.2}>&amp;</Word>{' '}
+          <Word delay={0.24} className="bg-linear-to-r from-brand-deep via-primary to-brand-sky bg-clip-text text-transparent">
+            Affordable
           </Word>{' '}
-          <Word delay={0.38} className="bg-linear-to-r from-primary to-brand-sky bg-clip-text text-transparent">
-            Service.
-          </Word>
+          <Word delay={0.28}>RO</Word> <Word delay={0.32}>Water</Word> <Word delay={0.36}>Purifier</Word>{' '}
+          <Word delay={0.4} className="bg-linear-to-r from-primary to-brand-sky bg-clip-text text-transparent">
+            Service
+          </Word>{' '}
+          <Word delay={0.44}>at</Word> <Word delay={0.48}>Your</Word> <Word delay={0.52}>Doorstep</Word>
         </h1>
 
-        <ul className="mt-9 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 lg:flex-nowrap">
+        <ul className="mt-9 grid grid-cols-2 gap-2 text-left sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-3 lg:flex-nowrap">
           {highlights.map((item, index) => (
             <li
               key={item}
-              className="glass animate-fade-up inline-flex items-center gap-2 whitespace-nowrap rounded-full px-4 py-2.5 text-sm font-medium text-foreground shadow-sm shadow-primary/10 transition-transform duration-300 hover:-translate-y-0.5 sm:text-base"
+              className="glass animate-fade-up flex items-center justify-start gap-2 rounded-2xl p-2.5 text-xs font-medium text-foreground shadow-sm shadow-primary/10 transition-transform duration-300 hover:-translate-y-0.5 sm:inline-flex sm:rounded-full sm:px-4 sm:py-2.5 sm:text-sm sm:whitespace-nowrap lg:text-base"
               style={{ '--delay': `${0.55 + index * 0.08}s` } as CSSProperties}
             >
-              <span className="inline-flex size-5 items-center justify-center rounded-full bg-primary text-primary-foreground">
+              <span className="inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">
                 <Check className="size-3" strokeWidth={3.5} aria-hidden="true" />
               </span>
-              {item}
+              <span className="leading-tight sm:leading-normal">{item}</span>
             </li>
           ))}
         </ul>

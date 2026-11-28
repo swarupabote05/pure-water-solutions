@@ -9,16 +9,16 @@ export const images = {
     "blurDataURL": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4WAoAAAAQAAAAEwAACAAAQUxQSLMAAAAFgGPb2rHn+W3bLu2/tVWyYpIuVWbgNhOx7VS2bdvpkilExAQAOA6P4d/oZkzh928kNKSq1XVNQsQxANDvyD8vVOenKzqD0LYGvlrQrzg/4mVeucE+yZ8NIUi5ybGqj/0FpJmKR26/XmBf5zDHNcldJ3eNdEP/0jw8fO5cS94umUv1RvLHC2D3uRjkDl7ekXlAE69DP4eo69m5MwZZzEbW9hb1YkxP5+oPoNV26dvnwc78LwBWUDggggAAABAEAJ0BKhQACQA+7WKqTamlpCIwCAEwHYlsAJ0yhHgYLDzsE9hDaraAAP6poRTECRAPqAzHF+Sf0zDbTZwbKQzyANxB9Nh+uQhKjt8dvs4OFJZ7KX0z4MbTTpW4r6HDWD+GX3kSI4ZMITz1cmhgIwzRu4kJ8QEOxqcg5DaYEEYwAAA="
   },
   "about": {
-    "src": "/images/about-technician.webp",
+    "src": "/images/about-technician.jpg",
     "width": 800,
     "height": 1000,
-    "blurDataURL": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABwBACdASoQABQAPu1iqU2ppaOiMAgBMB2JYwC7AYxYtsuZU6f9PHXXfyy14AD+7ek5fpFrmcvnbEdLx+m1CC5UixuoyFIhIyW7ianAl8EJm31g1IhDboKQUE0gFub5pwdpeYaW01CUfw9G1zQ8basIfSzAv35gXJhnIiRLC/OrE+VhA0x8NDcAAAA="
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEGSURBVChTFcpBS8JgAIDh7+K1X9Mf8A906tLdIDAMNLxo8F2CQiIoCiKhU4SB1TwYK3WTSGJj6Gy1YsMRHkRn2vAUO7zRc37EaDRMRlEoX622dN9Mabu2DAJPWuaTbDcVKeI4LgHMpl8MnA7Xe1km4yFdQ8fQa4jF70L+h8Dr0WhoHOQzdA0N33OZz2eIT8+W41FA33rG9wNsd4BpGThOn++fCHF5cSK1h1uUs32sVp1JOKVyfkT1qozvvSMeVUUOvD7VwyK9tkoYTrkpH6OpNSbhGGGbTVnXW+QzGxQLBbZy2+xkN7m/q/DS0RGnu7nSamqdxPIKS8k1RCJBOp2i1zX4cEz+APeyxAKnlJGOAAAAAElFTkSuQmCC"
   },
   "service:filter-checkup": {
-    "src": "/images/services/filter-checkup.webp",
-    "width": 960,
-    "height": 720,
-    "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZQC7BHAAuhOYVZXSTvyODHAA/mzGVlFbZm/k0Wfgplo9RhaP3Fg5x478PdGDVcq4uHlbplEKq/0YiSRGCp7KNx05cAntwtW9/Pf+ZVLZi+QP1l3Yyo8eB2WsMSs6zhMpDeW7TXCax2CLlTwjSi7JcoAAAA=="
+    "src": "/images/services/filter-checkup.jpg",
+    "width": 1024,
+    "height": 764,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEOSURBVChTFcvNS8JgAAfg97/q7Dm8eLIOQdRBSqJDUIGHt4+LWCyKUNHQNSJQh0PawGhFxRLT1RysEhl+sJprSW3dKviFz/0hM9OhgKLItNvt0H6/Q0efDjWMFq3dVqlptimZCgcTtm1i7MtzcVbh8TEa4rFxjeZDDYRh4nRg9fDz+wdNU7E9H4J2J0Mq5FCUBBDHdeh4+/43dOMFXPYY0kkW7G4MbGYHRLkS6WuvDc/3MHRc1C8vwO9tIDYbxNbaAshkYIJG58J4etbRqArIrEegqvdgNlewuhwBSSYPaT5/hHKRRbN+gzf7HS1dR4kvIX0QB+FyqYQocCifpiGLBTD7KSxGl1CRzmFZA/wDJe7AP//ggCgAAAAASUVORK5CYII="
   },
   "service:filter-replacement": {
     "src": "/images/services/filter-replacement.webp",
@@ -27,28 +27,28 @@ export const images = {
     "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZwAAJ9n8KXIKJUDtgAD+8eDFDKHkLuXcW1xQ/8CjoqyTKHjMfbdfCeZ3TUuOBE7nXl5y65UQkMGyMk3TLj1M9ojgX5LutVuol12S+p1xmRHRRDBTaoFI0WjdYAAA"
   },
   "service:repair-checkup": {
-    "src": "/images/services/repair-checkup.webp",
-    "width": 960,
-    "height": 720,
-    "blurDataURL": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYwCdACHADOOQ3y0P2KVyAAD+xCCd7NXEQ72Nbtje7f6KflaBNWIBgfCA71sWNCHnWrJHRDQhaDSRD5uu5cF6THP8j9F9SYfTCq3L9g2EcKhY3+xb29eiR4JBHsOJ5GOtFFoDvUSiNqz3yVTakq+CJQItXKLD91PAAA=="
+    "src": "/images/services/repair-checkup.jpg",
+    "width": 1024,
+    "height": 764,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEJSURBVChTFcFdK0NhAMDx5zO5l5dSbsiF5oYvgNu5Unsu1DC0FU2W1MLF7MhwPEqyl1Y7re201jppjnWSZpuOwzYk9ZffT1ya9ZGc8yatp6as27Y0ckoqXZNKpWSllJFCr9ghy/2l3Hil//lFu9kgGQuzvx6A7w5CK1ryuvRITJm03Q+6vXfSR1G01SX+Cb3SkHquTDC4RvbiFMepo87PWPRv0O96CFW8l6b9QsEwiWyG2FlZRt0ZmA8dfr56iFS+Jq1nj2bLY2vvgLmZaeLHSQpVB9f1ELphycSNQTQeYWJqgNGxcU6uMhxuR0nuhhGJtBnS8lUmfT6GhgdZ8AfI3GYJz8/SquX5AxAmwrQM2+riAAAAAElFTkSuQmCC"
   },
   "service:ro-uninstallation": {
-    "src": "/images/services/ro-uninstallation.webp",
-    "width": 960,
-    "height": 720,
-    "blurDataURL": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZgCsAywBKVexOQyg24SeIAAA/rfAzuw+cYrMKlGUUaABntNwdiKrJ/klg5tibcW4Pk68kv09zhcDXT3YniTPa5B8ZbhYtLEls6m/JchjxR6XtCvPWytud8gr7e5MPqjM8zUDtz8YIrrsQqkMWsLxPmaKNJurB1hn2wAA"
+    "src": "/images/services/ro-uninstallation.jpg",
+    "width": 1024,
+    "height": 764,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAETSURBVChTAQgB9/4AfY2FQcPLwYDhy6uAwbGbgLOrm4Crp5eAuamNgPfz6YAAd4V8i9Pb1P//9N7/0rKO/5eEb/9lU0T/1bmX//r//f8AqbOtgNzi3//c187/tqKG/4l7df9tWk//wLuw/97r8/8A2efngP////9qfH//YXh+/8TO3f+fsb7/uMjO/+Hp7v8Ac5GtgJawwf92eXP/dXl6/8W1rv/AuLX/qqOg/9nj6f8AAClZgBxKdP92lLL/qaOf/6mLeP+mhXL/i2NR/3qSp/8AfY+hgD5jjf9Zfqb/hm1W/66usf+joaP/gW9i/3KXtP8AsaWUi9PIuv+xo5P/g2ZI/yU2Q/8iMTz/komB/7fK3P/bk6+x13mmmwAAAABJRU5ErkJggg=="
   },
   "service:under-counter-installation": {
-    "src": "/images/services/under-counter-installation.webp",
-    "width": 960,
-    "height": 720,
-    "blurDataURL": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAACQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgCdMoMqm0kBv/AFyp5/MnaIbwAA/mZOo86Iko7PU8NLNJIwNfJuOCKw8VG3uDxD5Wix+OK2sWdUa0XxTFVope/LoBRAAwMdvjuKW9R2IuadWMM+Why4GAda4v1OKWdUnJNvg8f9R72ziQgPCEXSjC19lZdEaMufLMNm8KOVBC9J1V7OZA214Q8AAA=="
+    "src": "/images/services/under-counter-installation.jpg",
+    "width": 1024,
+    "height": 764,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAENSURBVChTNcNPKINhAMDh9+Tk5ugiF0mY2WkzIUtq7ZORpG9amTWSqG0t1DvsX5vW17JZiw8HQxYrp0WWclVKtJTm6KQcXH9KeeoRkfDS4H4hKUvlotR2gjKXicna26sE/oqLk73k89M93z9fvNdfCPmmuD7K8k+E1oJSy+2S1w9Z9Qcw9RhYnHWTSSeIRzYQlt426Robwm7uRLW2UL3UuXv84OYsz3FAQRSXLTLlHUFVVVI+Ow/6FrX6J6dxP5VtJyI93S79k31k9XMKWozsgsJtpUpYHWbTZUas2JrlnK0DLRElEfAwYOii32RlRrHhUccRju7GZGjCyLrXiXveR0PrKKLJSFQ7oHxV4heIG5qZEN0NUAAAAABJRU5ErkJggg=="
   },
   "service:wall-mounted-installation": {
-    "src": "/images/services/wall-mounted-installation.webp",
-    "width": 960,
-    "height": 720,
-    "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JQBWAMY7TD5UJPJvILj2AAP7uQ004uH6BeZIRkHQHCxMMobctufqs2Jw7B3EgaK9XRgW3SlpitSw8we9Grin673nHoiZQS9EYujWFNM3gSiyf2t0aFnJtYY+vhtIi11FwnEuZLF7FqwgESEAaIgARUAIuAA=="
+    "src": "/images/services/wall-mounted-installation.jpg",
+    "width": 1024,
+    "height": 768,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAGCAYAAAD+Bd/7AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADRSURBVBhXAcYAOf8A49/XQfPn24Df0cGA08e7gLmvpYC3nYOAw595gP/37YAA5+Hai//67f/5693/18Gx/6+Bbv/Pr5L/0K2H//////8A49fPgPDm4P/g1c3/y8LE/6CJjf/QtJr/gmpR/6inq/8Az8O7gNzPyv/PxL//4d3m/9DT4v+njXb/a1I9/5uaoP8Ax8G/gL2vpf+yppr/1czK/8Shl/+daUv/glU9/6+clf8An4Bji8Cbdv+uhV//2cnE/93Q1P96ZVz/ZU5F/+TY0v9JG46C7wfj0QAAAABJRU5ErkJggg=="
   },
   "product:ao-smith-hot-black": {
     "src": "/images/products/ao-smith-hot-black.webp",
@@ -145,6 +145,42 @@ export const images = {
     "width": 447,
     "height": 447,
     "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoUABQAPu1iqE4ppaOiMBgMATAdiUAZmgHq8NKOzllujW1t4AD+84Hcm2GvYRSTZ5Se0k42NAKAhRusKsxYFwHLdgt/SYKksyfehb07psKMTIcusS4AAA=="
+  },
+  "product:native-m0": {
+    "src": "/images/products/native-m0.png",
+    "width": 724,
+    "height": 720,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAADklEQVR4nGP4CgYMEAoAUHILfRDviCcAAAAASUVORK5CYII="
+  },
+  "product:native-m1": {
+    "src": "/images/products/native-m1.png",
+    "width": 217,
+    "height": 296,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAADklEQVR4nGP4CgYMEAoAUHILfRDviCcAAAAASUVORK5CYII="
+  },
+  "product:livpure": {
+    "src": "/images/products/livpure.png",
+    "width": 222,
+    "height": 222,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAADklEQVR4nGP4CgYMEAoAUHILfRDviCcAAAAASUVORK5CYII="
+  },
+  "product:blue-star": {
+    "src": "/images/products/blue-star.png",
+    "width": 447,
+    "height": 447,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAADklEQVR4nGP4CgYMEAoAUHILfRDviCcAAAAASUVORK5CYII="
+  },
+  "product:faber": {
+    "src": "/images/products/faber.png",
+    "width": 222,
+    "height": 296,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAADklEQVR4nGP4CgYMEAoAUHILfRDviCcAAAAASUVORK5CYII="
+  },
+  "product:kent": {
+    "src": "/images/products/kent.png",
+    "width": 222,
+    "height": 296,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAADklEQVR4nGP4CgYMEAoAUHILfRDviCcAAAAASUVORK5CYII="
   }
 } as const satisfies Record<string, ImageAsset>
 

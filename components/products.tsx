@@ -48,6 +48,12 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
             )
           })}
 
+          {product.images.length === 0 ? (
+            <div className="flex h-full w-full items-center justify-center p-4 text-center">
+              <span className="text-xs font-medium text-muted-foreground">Awaiting product image</span>
+            </div>
+          ) : null}
+
           <span className="glass absolute left-3 top-3 rounded-full px-3 py-1 text-xs font-semibold text-primary shadow-sm">
             {product.brand}
           </span>
