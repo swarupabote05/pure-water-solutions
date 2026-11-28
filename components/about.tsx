@@ -74,7 +74,7 @@ export function About() {
           <Reveal delay={80} className="flex flex-col gap-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
             <p>
               <strong className="text-[2em] font-semibold text-foreground leading-tight">Pure Water Solutions</strong>{' '}
-              is a professional RO repair and water purifier service business based in Wakad, Pimpri-Chinchwad. We help homes
+              is a professional RO repair and water purifier service business based in Pimpri-Chinchwad & Pune. We help homes
               across Wakad and the surrounding areas of Pune, Maharashtra keep their drinking water clean and their purifiers
               running smoothly.
             </p>

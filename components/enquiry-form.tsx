@@ -151,7 +151,7 @@ export function EnquiryForm() {
 
       <div className="flex flex-col gap-2">
         <label htmlFor="enquiry-message" className="text-sm font-semibold text-foreground">
-          Message <span className="font-normal text-muted-foreground">(optional)</span>
+          Problem/Address <span className="font-normal text-muted-foreground"></span>
         </label>
         <textarea
           id="enquiry-message"

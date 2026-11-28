@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowLeft, CheckCircle2, ChevronRight, Mail, MapPin, Phone, Shield } from 'lucide-react'
 
+import { FloatingCall } from '@/components/floating-call'
 import { FloatingWhatsApp } from '@/components/floating-whatsapp'
 import { SiteFooter } from '@/components/site-footer'
 import { WhatsAppIcon } from '@/components/whatsapp-icon'
@@ -522,6 +523,7 @@ export default function PrivacyPolicyPage() {
       </main>
 
       <SiteFooter />
+      <FloatingCall />
       <FloatingWhatsApp />
     </>
   )

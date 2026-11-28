@@ -1,6 +1,7 @@
 import { About } from '@/components/about'
 import { BrandMarquee } from '@/components/brand-marquee'
 import { Contact } from '@/components/contact'
+import { FloatingCall } from '@/components/floating-call'
 import { FloatingWhatsApp } from '@/components/floating-whatsapp'
 import { Hero } from '@/components/hero'
 import { Products } from '@/components/products'
@@ -27,6 +28,7 @@ export default function HomePage() {
         <Contact />
       </main>
       <SiteFooter />
+      <FloatingCall />
       <FloatingWhatsApp />
     </>
   )

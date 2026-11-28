@@ -105,10 +105,10 @@ export const images = {
     "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoOABQAPu1iqU2ppaOiMAgBMB2JaQAD5MkgAuN2DkzyMUAA/rdmJdc8Tbbcv2exiUreHAa6uBgURL0iFPrz4GL1+4ejJKUNSU90KNGxzveuF551xOXfx/VG/TP1CAfssAz/SByx2NUf8aDzgwQnBQAA"
   },
   "product:native": {
-    "src": "/images/products/native.webp",
-    "width": 760,
-    "height": 1051,
-    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoOABQAPu1kq04ppaQiMAgBMB2JYwCdACKJYmtD4KrjXaT4AAD+vBENRq5vwsq6G48z/cLoS5KkOqec4Rl3qf9QR5GoGAryDn1X22/49jtM76jS3uwZHh6EL8ZLWQfb/aAAAA=="
+    "src": "/images/products/native.jpg",
+    "width": 554,
+    "height": 554,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD/SURBVChTJcxPS4NgAAfg92t49ibY0XunBuvgpX0KLxFd1uW9tIsHBwtajaUiIuLMHL46l/+arBYLocARdKlDn+MX1eG5PsQYj/eZ51HHtP4ErkdD16e2blLmB5TY06m6zkukc4ZqmWFyeYXeUQ+dgw5Oj09AXMuhebxAOAuQsgUG5wNIkgSO4yCKeyC/5eq+RDRnyJYFjBsDsixDEASIogiShgndPm5RZg/Y1M/w3Bm6h13wPP8/+K5DV3mBJIqRsBhFXkHXTSiKgn7/DETTVDocahiNLmBZNsK7AE3T4PWtxW73DnI9nqhhGMHzblHXG6wrhpenHG37ga/Pb/wAStmriPaQD8QAAAAASUVORK5CYII="
   },
   "product:pureit-classic-ro-mf": {
     "src": "/images/products/pureit-classic-ro-mf.webp",
@@ -154,9 +154,9 @@ export const images = {
   },
   "product:native-m1": {
     "src": "/images/products/native-m1.png",
-    "width": 217,
-    "height": 296,
-    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAADklEQVR4nGP4CgYMEAoAUHILfRDviCcAAAAASUVORK5CYII="
+    "width": 447,
+    "height": 447,
+    "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC5SURBVChTbc09DkRgFIXhKRUiorEHovATIkEzCjQkIlFp7UArbqERlRXagE5090w+xShmTvUWT3JezPw+z5O2baO2bSlNU+r7npZlIWamFzOv13WhrmvIsgxFUZAkCcqyhJgAtO87qqqCpmmQJAlRFCHLsgccx4Gu66DrOlRVhe/7yPP8ASLmeUYcx7As6z+YpgmO4yAMQwRB8AvGcYRpmnBdF57noSiKL1hFDMMAwzBg2/Z90TTNDT7dP578bEH/DQAAAABJRU5ErkJggg=="
   },
   "product:livpure": {
     "src": "/images/products/livpure.png",

@@ -226,7 +226,7 @@ export const brandCategories: BrandCategory[] = [
           {
             name: 'Native Water Purifier',
             brand: 'Native',
-            images: [{ key: 'product:native', alt: 'Native wall-mounted water purifier dispensing water into a glass' }],
+            images: [{ key: 'product:native', alt: 'Native wall-mounted water purifier in modern kitchen' }],
           },
           {
             name: 'Native M0',
