@@ -40,7 +40,7 @@ export const whatsappMessages = {
 }
 
 const mapsQuery = encodeURIComponent(`${site.name}, ${fullAddress}`)
-export const mapsDirectionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(fullAddress)}`
+export const mapsDirectionsUrl = 'https://maps.app.goo.gl/WokS9TXHm84t7PfS6'
 export const mapsEmbedUrl = `https://www.google.com/maps?q=${mapsQuery}&z=15&output=embed`
 
 export const navLinks = [

@@ -9,13 +9,13 @@ export const images = {
     "blurDataURL": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4WAoAAAAQAAAAEwAACAAAQUxQSLMAAAAFgGPb2rHn+W3bLu2/tVWyYpIuVWbgNhOx7VS2bdvpkilExAQAOA6P4d/oZkzh928kNKSq1XVNQsQxANDvyD8vVOenKzqD0LYGvlrQrzg/4mVeucE+yZ8NIUi5ybGqj/0FpJmKR26/XmBf5zDHNcldJ3eNdEP/0jw8fO5cS94umUv1RvLHC2D3uRjkDl7ekXlAE69DP4eo69m5MwZZzEbW9hb1YkxP5+oPoNV26dvnwc78LwBWUDggggAAABAEAJ0BKhQACQA+7WKqTamlpCIwCAEwHYlsAJ0yhHgYLDzsE9hDaraAAP6poRTECRAPqAzHF+Sf0zDbTZwbKQzyANxB9Nh+uQhKjt8dvs4OFJZ7KX0z4MbTTpW4r6HDWD+GX3kSI4ZMITz1cmhgIwzRu4kJ8QEOxqcg5DaYEEYwAAA="
   },
   "about": {
-    "src": "/images/about-technician.jpg",
+    "src": "/images/about-technician-new.jpg",
     "width": 819,
     "height": 1024,
     "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEPSURBVChTFco9S0JRAIDhM+TWjwmcmqIf0CKBRjUUEYVEWS7lcgajQYI+CGkohEAHMRfNzK4SinJLO13JRPFGFKHXArFokIY3euZHtNtv472eJY3KjazXdKlqSppmQxqqJPVSWorB4DcA8PnxQqtaILy9htV+pZhPcxELIfqDvvwPZlNxldEIeFdQtzmmZ2ZxTE4h6g1Ddt6febgr0GyaGE8m1UcDl9PJiH0UcXZyKLXLGPHgDmUtQcfqEj09IrjnJxIOIdKpuGw1FNFdH/e5FFa3S/R4n7yW5PvnC6H0jExkr/G6F/FtbbK6voHP4yZ5HqFYyCIO/J6AY36BIfsEw2MuhM3G0vIclXKJWlXnDw7qu1xVJ794AAAAAElFTkSuQmCC"
   },
   "service:filter-checkup": {
-    "src": "/images/services/filter-checkup.jpg",
+    "src": "/images/services/filter-checkup-new.jpg",
     "width": 1024,
     "height": 764,
     "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEMSURBVChTFcvNS8JwHAfg3z/VOToG0aGL0iHq0ouBHQKDvHzrZAxbEWuFuiEFaU4smxAse0HGYisVUmjImNrYkhV0qesnfO4PW5ifm9L1OrlujwaDHoXfI+p2W2Q0NHIcm1g0Osv5voOx378fVK8VhF8BmuYTrFcDjOf3yA8+YLbekJVySK1G0NTvUCtIKKoVsFEY0HjzQhYbiSQqFwrUswxkLgn5lANr1GvkuTbcfh+drg3z4R6lfcL24gx2E2tg05MTFFuK4N3u4EWr4mRrGZb1jPTOJhLxFTBBOCJJyqBclGEaj/C8T7TabZRKlxAPU2D53DFXLeehnIvQbgpIH4iIrcdxpd5iOBzgH8eevBYw2cZxAAAAAElFTkSuQmCC"
@@ -33,7 +33,7 @@ export const images = {
     "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEJSURBVChTFcFdK0NhAMDx5zO5l5dSbsiF5oYvgNu5Unsu1DC0FU2W1MLF7MhwPEqyl1Y7re201jppjnWSZpuOwzYk9ZffT1ya9ZGc8yatp6as27Y0ckoqXZNKpWSllJFCr9ghy/2l3Hil//lFu9kgGQuzvx6A7w5CK1ryuvRITJm03Q+6vXfSR1G01SX+Cb3SkHquTDC4RvbiFMepo87PWPRv0O96CFW8l6b9QsEwiWyG2FlZRt0ZmA8dfr56iFS+Jq1nj2bLY2vvgLmZaeLHSQpVB9f1ELphycSNQTQeYWJqgNGxcU6uMhxuR0nuhhGJtBnS8lUmfT6GhgdZ8AfI3GYJz8/SquX5AxAmwrQM2+riAAAAAElFTkSuQmCC"
   },
   "service:ro-uninstallation": {
-    "src": "/images/services/ro-uninstallation.jpg",
+    "src": "/images/services/ro-uninstallation-new.jpg",
     "width": 1024,
     "height": 764,
     "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEPSURBVChTBcHBK0NxAMDx3//hpJSjixsXkRxFcpDakiJSvM3Yyn6YhfWYzTa1ZE9mXtue8aw5UNuKrGQtJTwjh504cXL6+nzE4sZaV6lSkh+VtCydxqWpx6WejMnrtCr5+5LC6XMHaq+P8FunmlOJLM8wPtjDrbHN8/cPInWWldbnO9bTAxcJH/4FhbnRATZ3w0zsmYiXRkMCTHq82OaXKN9bHJ4XCet5Tq7uEMpOVkaMIg6XguJyUzazFAt5YpEYtXoDIVpHZFOfA2coR0rb53jdxdHKLD5bP46tJMKjarLTrjLsSbI6NUQmkyNxoOGdtqNETYShhQLVm0uMRBA51ktLezfNbR0E/V4KlTf+Aa6Mq9vOBbbLAAAAAElFTkSuQmCC"

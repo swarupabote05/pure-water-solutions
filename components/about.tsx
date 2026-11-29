@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import type { CSSProperties } from 'react'
-import { ArrowRight, Droplets, Filter, Headset, HeartHandshake, Layers, MapPin, Wrench } from 'lucide-react'
+import { ArrowRight, Droplets, Filter, Headset, HeartHandshake, Layers, Wrench } from 'lucide-react'
 
 import { Reveal } from '@/components/reveal'
 import { SectionHeading } from '@/components/section-heading'
@@ -40,19 +40,6 @@ export function About() {
               aria-hidden="true"
               className="absolute inset-x-0 bottom-0 h-1/3 bg-linear-to-t from-brand-deep/45 to-transparent"
             />
-          </div>
-
-          <div
-            className="glass animate-float absolute -bottom-5 left-4 flex items-center gap-3 rounded-2xl px-4 py-3 shadow-xl shadow-primary/15 sm:-left-6 sm:px-5 sm:py-4"
-            style={{ '--dur': '7s' } as CSSProperties}
-          >
-            <span className="inline-flex size-10 items-center justify-center rounded-full bg-primary text-primary-foreground">
-              <MapPin className="size-5" aria-hidden="true" />
-            </span>
-            <p className="text-sm leading-tight">
-              <span className="block font-heading text-base font-semibold text-foreground">Wakad, Pune</span>
-              <span className="text-muted-foreground">Pimpri-Chinchwad &amp; nearby</span>
-            </p>
           </div>
 
           <div
