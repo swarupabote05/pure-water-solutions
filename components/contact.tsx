@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Mail, MapPin, Navigation, Phone } from 'lucide-react'
+import { ExternalLink, Mail, MapPin, Navigation, Phone } from 'lucide-react'
 
 import { EnquiryForm } from '@/components/enquiry-form'
 import { Reveal } from '@/components/reveal'
@@ -96,8 +96,20 @@ export function Contact() {
                     <MapPin className="size-5" aria-hidden="true" />
                   </span>
                   <address className="not-italic">
-                    <span className="block font-heading text-base font-semibold text-foreground sm:text-lg">{site.name}</span>
-                    <span className="block text-sm leading-relaxed text-muted-foreground">{fullAddress}</span>
+                    <a
+                      href={mapsDirectionsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group/addr inline-block"
+                      title="Open location on Google Maps"
+                    >
+                      <span className="block font-heading text-base font-semibold text-foreground transition-colors group-hover/addr:text-primary sm:text-lg">
+                        {site.name}
+                      </span>
+                      <span className="block text-sm leading-relaxed text-muted-foreground transition-colors group-hover/addr:text-foreground">
+                        {fullAddress}
+                      </span>
+                    </a>
                   </address>
                 </div>
                 <a
@@ -110,13 +122,25 @@ export function Contact() {
                   Get Directions
                 </a>
               </div>
-              <iframe
-                title={`Map showing the location of ${site.name} in Wakad, Pimpri-Chinchwad`}
-                src={mapsEmbedUrl}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                className="block h-64 w-full border-0 sm:h-72"
-              />
+              <div className="relative">
+                <iframe
+                  title={`Map showing the location of ${site.name} in Wakad, Pimpri-Chinchwad`}
+                  src={mapsEmbedUrl}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  className="block h-64 w-full border-0 sm:h-72"
+                />
+                <a
+                  href={mapsDirectionsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="glass absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-semibold text-foreground shadow-lg transition-transform duration-300 hover:scale-105 hover:text-primary"
+                >
+                  <MapPin className="size-3.5 text-primary" aria-hidden="true" />
+                  <span>View on Google Maps</span>
+                  <ExternalLink className="size-3 text-muted-foreground" aria-hidden="true" />
+                </a>
+              </div>
             </div>
           </Reveal>
 

@@ -39,9 +39,9 @@ export const whatsappMessages = {
     `Hello, I am interested in the ${name} water purifier. Please share the price and details.`,
 }
 
-const mapsQuery = encodeURIComponent(`${site.name}, ${fullAddress}`)
-export const mapsDirectionsUrl = 'https://maps.app.goo.gl/WokS9TXHm84t7PfS6'
-export const mapsEmbedUrl = `https://www.google.com/maps?q=${mapsQuery}&z=15&output=embed`
+const mapsQuery = encodeURIComponent('Flat no -101, Purewater Solutions, Siddhivinayak Apartment, Venu Nagar Cotes, Wakad, Pimpri-Chinchwad, Maharashtra 411057')
+export const mapsDirectionsUrl = 'https://maps.app.goo.gl/T98QnQ41NBULJN9dA?g_st=aw'
+export const mapsEmbedUrl = `https://www.google.com/maps?q=${mapsQuery}&z=16&output=embed`
 
 export const navLinks = [
   { id: 'home', label: 'Home' },
