@@ -30,7 +30,7 @@ export function About() {
               src={images.about.src}
               width={images.about.width}
               height={images.about.height}
-              alt="Pure Water Solutions service technician in a branded polo standing beside a wall-mounted RO water purifier"
+              alt="Pure Water Solutions service technician in branded polo holding a service toolbox beside a Native water purifier"
               placeholder="blur"
               blurDataURL={images.about.blurDataURL}
               sizes="(min-width: 1024px) 560px, 90vw"
