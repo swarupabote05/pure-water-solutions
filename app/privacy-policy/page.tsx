@@ -11,7 +11,7 @@ import { images } from '@/lib/image-data'
 import { fullAddress, mapsDirectionsUrl, site, whatsappLink, whatsappMessages } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Pure Water Solutions',
+  title: 'Privacy Policy',
   description:
     'Privacy Policy for Pure Water Solutions - Learn how we collect, use, and protect your information for RO repair and water purifier services in Pune.',
   alternates: {
@@ -121,8 +121,8 @@ export default function PrivacyPolicyPage() {
                 </p>
                 <p>
                   This Privacy Policy outlines how we collect, use, store, process, and protect your personal information when you visit or interact with our website (
-                  <a href="https://www.purewatersol.in/" target="_blank" rel="noopener noreferrer" className="font-medium text-primary hover:underline">
-                    https://www.purewatersol.in/
+                  <a href="https://purewater-sol.com" target="_blank" rel="noopener noreferrer" className="font-medium text-primary hover:underline">
+                    https://purewater-sol.com
                   </a>
                   ), submit enquiries, contact us via phone, WhatsApp, or email, or schedule a service appointment with our technicians. By using our website and services, you agree to the collection and use of information in accordance with this Privacy Policy.
                 </p>
@@ -449,7 +449,7 @@ export default function PrivacyPolicyPage() {
                 <div className="rounded-xl border border-border/80 bg-background p-4 shadow-2xs">
                   <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Website</p>
                   <div className="mt-1">
-                    <a href={site.url} className="text-sm font-semibold text-primary hover:underline">
+                    <a href={site.url} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-primary hover:underline">
                       {site.url.replace(/^https?:\/\//, '')}
                     </a>
                   </div>

@@ -2,7 +2,7 @@ import type { ImageKey } from './image-data'
 
 export const site = {
   name: 'Pure Water Solutions',
-  url: 'https://purewatersol.in',
+  url: 'https://purewater-sol.com',
   title: 'Pure Water Solutions | RO Repair & Water Purifier Service in Wakad, Pune',
   description:
     'Pure Water Solutions provides RO repair, water purifier servicing, filter replacement, installation and maintenance in Wakad, Pimpri-Chinchwad, Pune. Contact us for service enquiries.',

@@ -20,11 +20,13 @@ export const metadata: Metadata = {
   keywords: [
     'RO Repair in Wakad',
     'RO Service in Wakad',
+    'Water Purifier Service in Wakad',
     'Water Purifier Repair in Wakad',
     'RO Installation in Wakad',
     'RO Filter Replacement in Wakad',
     'Water Purifier Service in Pimpri-Chinchwad',
     'RO Repair in Pimpri-Chinchwad',
+    'Water Purifier Service in Pune',
     'Water Purifier Maintenance in Pune',
     'Kent RO Service',
     'Aquaguard RO Service',
@@ -71,7 +73,7 @@ const structuredData = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'LocalBusiness',
+      '@type': ['LocalBusiness', 'Organization'],
       '@id': `${site.url}/#business`,
       name: site.name,
       url: site.url,

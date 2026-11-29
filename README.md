@@ -18,9 +18,9 @@ Built with React (Next.js App Router) and Tailwind CSS. There is no backend or d
 
 ## Connecting a custom domain
 
-1. In Vercel open the project, then **Settings → Domains → Add Domain** and enter your domain (for example `purewatersol.in`).
+1. In Vercel open the project, then **Settings → Domains → Add Domain** and enter your domain (`purewater-sol.com`).
 2. At your domain registrar add the DNS records Vercel shows: an `A` record for the root domain and a `CNAME` record for `www`.
 3. Wait for DNS to propagate. Vercel issues the HTTPS certificate automatically.
-4. If the domain differs from `https://purewatersol.in`, update `site.url` in `lib/site.ts` so the canonical URL, sitemap and structured data match.
+4. `site.url` in `lib/site.ts` is configured as `https://purewater-sol.com` for canonical URLs, sitemap, Open Graph and structured data.
 
-The footer links to `https://purewatersol.in/privacy-policy.html`. If this site replaces the one currently on that domain, add the policy as `public/privacy-policy.html` so the link keeps working.
+The website serves the Privacy Policy at `https://purewater-sol.com/privacy-policy`.
